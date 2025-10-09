@@ -1,0 +1,52 @@
+magic
+tech sky130A
+timestamp 1759919508
+<< metal1 >>
+rect 125 720 130 730
+rect 125 680 130 690
+rect 1400 685 1405 695
+rect 125 500 130 510
+rect 445 495 450 505
+rect 765 495 770 505
+rect 1085 495 1090 505
+rect 1400 495 1405 505
+rect 125 300 130 315
+rect 125 15 130 25
+use DFF  DFF_0
+timestamp 1759915648
+transform 1 0 55 0 1 195
+box 70 -280 390 610
+use DFF  DFF_1
+timestamp 1759915648
+transform 1 0 375 0 1 195
+box 70 -280 390 610
+use DFF  DFF_2
+timestamp 1759915648
+transform 1 0 695 0 1 195
+box 70 -280 390 610
+use DFF  DFF_3
+timestamp 1759915648
+transform 1 0 1015 0 1 195
+box 70 -280 390 610
+<< labels >>
+rlabel metal1 125 305 125 305 7 CLK
+port 1 w
+rlabel metal1 125 505 125 505 7 D
+port 2 w
+rlabel metal1 125 685 125 685 7 nD
+port 3 w
+rlabel metal1 1405 690 1405 690 3 nQ
+port 4 e
+rlabel metal1 125 725 125 725 7 VP
+port 5 w
+rlabel metal1 1085 500 1085 500 7 Q0
+port 6 w
+rlabel metal1 1405 500 1405 500 3 Q
+port 7 e
+rlabel metal1 765 500 765 500 3 Q1
+port 8 e
+rlabel metal1 445 500 445 500 3 Q2
+port 9 e
+rlabel metal1 125 20 125 20 7 VN
+port 10 w
+<< end >>

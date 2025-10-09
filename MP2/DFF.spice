@@ -1,0 +1,21 @@
+* NGSPICE file created from DFF.ext - technology: sky130A
+
+.subckt DFF VP D Q nQ nD CLK VN
+X0 Q nQ a_570_560# VP sky130_fd_pr__pfet_01v8 ad=0.225 pd=1.9 as=0.0625 ps=0.75 w=0.5 l=0.15
+X1 VN Q nQ VN sky130_fd_pr__nfet_01v8 ad=0.2 pd=1.8 as=0.125 ps=1 w=0.5 l=0.15
+X2 a_310_930# CLK nD VP sky130_fd_pr__pfet_01v8 ad=0.125 pd=1 as=0.25 ps=2 w=0.5 l=0.15
+X3 a_570_930# CLK VP VP sky130_fd_pr__pfet_01v8 ad=0.0625 pd=0.75 as=0.125 ps=1 w=0.5 l=0.15
+X4 VN nQ Q VN sky130_fd_pr__nfet_01v8 ad=0.2 pd=1.8 as=0.125 ps=1 w=0.5 l=0.15
+X5 VP a_310_560# a_310_930# VP sky130_fd_pr__pfet_01v8 ad=0.125 pd=1 as=0.125 ps=1 w=0.5 l=0.15
+X6 a_300_n400# CLK VN VN sky130_fd_pr__nfet_01v8 ad=0.0625 pd=0.75 as=0.225 ps=1.9 w=0.5 l=0.15
+X7 a_300_n40# CLK VN VN sky130_fd_pr__nfet_01v8 ad=0.0625 pd=0.75 as=0.225 ps=1.9 w=0.5 l=0.15
+X8 a_310_560# CLK D VP sky130_fd_pr__pfet_01v8 ad=0.125 pd=1 as=0.25 ps=2 w=0.5 l=0.15
+X9 nQ Q a_570_930# VP sky130_fd_pr__pfet_01v8 ad=0.225 pd=1.9 as=0.0625 ps=0.75 w=0.5 l=0.15
+X10 nQ CLK a_310_930# VN sky130_fd_pr__nfet_01v8 ad=0.125 pd=1 as=0.125 ps=1 w=0.5 l=0.3
+X11 Q CLK a_310_560# VN sky130_fd_pr__nfet_01v8 ad=0.125 pd=1 as=0.125 ps=1 w=0.5 l=0.3
+X12 a_570_560# CLK VP VP sky130_fd_pr__pfet_01v8 ad=0.0625 pd=0.75 as=0.125 ps=1 w=0.5 l=0.15
+X13 a_310_930# a_310_560# a_300_n40# VN sky130_fd_pr__nfet_01v8 ad=0.125 pd=1 as=0.0625 ps=0.75 w=0.5 l=0.15
+X14 VP a_310_930# a_310_560# VP sky130_fd_pr__pfet_01v8 ad=0.125 pd=1 as=0.125 ps=1 w=0.5 l=0.15
+X15 a_310_560# a_310_930# a_300_n400# VN sky130_fd_pr__nfet_01v8 ad=0.125 pd=1 as=0.0625 ps=0.75 w=0.5 l=0.15
+.ends
+
